@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv
+venv/
+*.png
+!recovery_vs_noise_updated.png
+!scale_dependence.png
